@@ -9,6 +9,8 @@ placeholder
 
 
 
+**Plarent's Draft**
+
 ### Overview
 
 Text adventure game is also text-based game which means employing an encoding system of characters designed to be printed as text data. There are most computers only read binary number (means 0 or 1), encoded formats, where a bit is the smallest unit of data. It has two possible values and each combination of bits represents a byte.
