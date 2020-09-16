@@ -1,4 +1,4 @@
-# Meeting Notes
+# Meeting Log
 ## **9/16/20**
 ### Absent
 _None_
