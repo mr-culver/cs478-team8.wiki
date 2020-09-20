@@ -1,11 +1,35 @@
-## **9/16/20**
+# **9/18/20**
 ### Absent
 _None_
 ### Meeting Summary
-* **What have you done?**
-* **What are you working on?**
-* **What do you plan to do next?**
+**What have you done?**
+* Drafted proposal presentation
+* Discussed IDE solutions & Google slide problems
 
-_Will transcribe from notes later_
+**What are you working on?**
+* Finalizing/organizing presentation
+* Ensure team members have a dev environment
+
+**What do you plan to do next?**
+* User stories
+
+### Duration
+30 minutes
+
+# **9/16/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Finished proposal
+
+**What are you working on?**
+* Decided on dev environment
+* Structured presentation
+
+**What do you plan to do next?**
+* Work on presentation
+* Focus on risks/other products
+
 ### Duration
 40 minutes
