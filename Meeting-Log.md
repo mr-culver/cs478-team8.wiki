@@ -1,3 +1,21 @@
+# **9/21/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Organized & practiced presentation
+* Meeting time on 9/25 shifted to 3 pm
+
+**What are you working on?**
+* Finalizing presentation
+* User stories
+
+**What do you plan to do next?**
+* Organize UML for next week
+
+### Duration
+40 minutes
+
 # **9/18/20**
 ### Absent
 _None_
