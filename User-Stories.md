@@ -1,4 +1,4 @@
-**1:**
+**Story 1:**
 
 **Title:** Starting game
 
@@ -6,12 +6,12 @@
 
 **Units:** 2
 
-As a player, I want to be able to start and restart the game with ease.
+As a player, I want to be able to start and restart the game with ease.  I should not need to exit the game to restart.
 
 ***
 
 
-**2:**
+**Story 2:**
 
 **Title:** Make a choice
 
@@ -19,12 +19,12 @@ As a player, I want to be able to start and restart the game with ease.
 
 **Units:** 10
 
-As a player, I want to be able to easily distinguish between available options and interact with the command prompt with ease.
+As a player, I want to be able to easily distinguish between available options and interact with the command prompt with ease.  I should not have to enter in commands randomly in confusion.
 
 ***
 
 
-**3:**
+**Story 3:**
 
 **Title:** Save game
 
@@ -32,12 +32,12 @@ As a player, I want to be able to easily distinguish between available options a
 
 **Units:** 20
 
-As a casual player, I want to be able to save my progress so I can play in small increments of time.
+As a casual player, I want to be able to save my progress so I can play in small increments of time.  I should not need to keep the game running in order to continue my progress at a later time.
 
 ***
 
 
-**4:**
+**Story 4:**
 
 **Title:** Determine current progress
 
@@ -45,12 +45,12 @@ As a casual player, I want to be able to save my progress so I can play in small
 
 **Units:** 10
 
-As a player, I want to be able to easily tell how far I've progressed in the game.
+As a player, I want to be able to easily tell how far I've progressed in the game.  I want to know what rooms I've come from and what I've done in those rooms, especially if I am coming back to the game after some time away.
 
 ***
 
 
-**5:**
+**Story 5:**
 
 **Title:** Level design
 
@@ -58,12 +58,12 @@ As a player, I want to be able to easily tell how far I've progressed in the gam
 
 **Units:** 20
 
-As a player, I want to be able to have enough content to play through and things to explore.
+As a player, I want to be able to have enough content to play through and things to explore.  I don't want to learn how to play the game and only have a few rooms to play through.
 
 ***
 
 
-**6:**
+**Story 6:**
 
 **Title:** Good ending
 
@@ -71,4 +71,4 @@ As a player, I want to be able to have enough content to play through and things
 
 **Units:** 20
 
-As a player, I want the game the come to a natural conclusion and feel rewarded at the end of the experience.
+As a player, I want the game the come to a natural conclusion and feel rewarded at the end of the experience.  I don't want it to end too soon or in a way that doesn't make sense, I want to feel satisfied and excited to play again.
