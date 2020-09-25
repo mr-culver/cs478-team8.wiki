@@ -1,3 +1,21 @@
+# **9/25/20**
+### Absent
+Jarrett Bastian, Plarent Cane
+### Meeting Summary
+**What have you done?**
+* Discussed layout of user stories
+* Compared other teams' stories
+* Finalized & added to stories
+
+**What are you working on?**
+* Game structure & UML
+
+**What do you plan to do next?**
+* Code design
+
+### Duration
+20 minutes
+
 # **9/21/20**
 ### Absent
 _None_
