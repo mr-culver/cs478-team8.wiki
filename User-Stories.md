@@ -1,115 +1,74 @@
-## Story 1:
+**1:**
 
-Title: Starting game
+**Title:** Starting game
 
-Priority: 1
+**Priority:** 1
 
-Units: 1
+**Units:** 2
 
-As a player 
-I want to start the game
-So that I can play the game
+As a player, I want to be able to start and restart the game with ease.
 
-
-## Story 2:
-
-Title: Make a choice
-
-Priority: 1
-
-Units: 2
-
-As a player 
-I want to make a choice in the game
-So that I can dictate which path I take in the game
+***
 
 
-## Story 3:
+**2:**
 
-Title: Take a walk
+**Title:** Make a choice
 
-Priority: 1
+**Priority:** 1
 
-Units: 2
+**Units:** 10
 
-As a player 
-I want to take a walk
-So that I can determine random events in the game.
+As a player, I want to be able to easily distinguish between available options and interact with the command prompt with ease.
 
-
-## Story 4:
-
-Title: Determine score
-
-Priority: 1
-
-Units: 2
-
-As a player 
-I want to know my current score
-So that I can know my progress
-
-## Story 5:
-
-Title: Restart Game
-
-Priority: 2
-
-Units: 1
-
-As a player 
-I want to restart the game
-So that I can play another round if I reach the end.
-
-## Story 6:
-
-Title: End game
-
-Priority: 2
-
-Units: 1
-
-As a player 
-I want to end the game
-So that I can stop playing
+***
 
 
-## Hours per week
-### Iteration 1:
-**Week 1:**
+**3:**
 
-Start game (1)
+**Title:** Save game
 
-Make a choice (2)
+**Priority:** 2
 
-Take a walk (3)
+**Units:** 20
 
-**Week 2:**
+As a casual player, I want to be able to save my progress so I can play in small increments of time.
 
-Determine score (4)
-
-Restart game (5)
-
-End game (6)
+***
 
 
-## Breaking the most complex user story into at least three tasks
+**4:**
 
-_**Make a choice (4)**_
+**Title:** Determine current progress
 
-**Task A:** Display choices
+**Priority:** 2
 
-Details: The choices available for the user are displayed to the user.
+**Units:** 10
 
-**Task B:** Determine previous choices made.
+As a player, I want to be able to easily tell how far I've progressed in the game.
 
-Details: Making a choice will depend on the previous choices made by the user
+***
 
-**Task C:** Select the desired choice.
 
-Details: The user makes a choice depending on the choices available.
+**5:**
 
-**Task D:** Determine the validity of the choice:
+**Title:** Level design
 
-Details: Determine if the selected choice is among the displayed choices.
+**Priority:** 3
 
+**Units:** 20
+
+As a player, I want to be able to have enough content to play through and things to explore.
+
+***
+
+
+**6:**
+
+**Title:** Good ending
+
+**Priority:** 4
+
+**Units:** 20
+
+As a player, I want the game the come to a natural conclusion and feel rewarded at the end of the experience.
