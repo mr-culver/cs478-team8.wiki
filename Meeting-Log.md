@@ -1,6 +1,6 @@
 # **9/25/20**
 ### Absent
-Jarrett Bastian, Plarent Cane
+_None_ - Miscommunication about meeting time
 ### Meeting Summary
 **What have you done?**
 * Discussed layout of user stories
