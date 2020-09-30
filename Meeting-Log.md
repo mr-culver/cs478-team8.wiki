@@ -1,3 +1,20 @@
+# **9/30/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Explored VS Code capabilities & extensions
+
+**What are you working on?**
+* UML for project and lab 4
+* Initial draft of UMLs
+ 
+**What do you plan to do next?**
+* Come together and agree/finalize UML
+
+### Duration
+40 minutes
+
 # **9/25/20**
 ### Absent
 _None_ - Miscommunication about meeting time
