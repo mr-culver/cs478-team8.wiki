@@ -1,3 +1,21 @@
+# **10/2/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Rough draft UML component diagram
+* Developed rough working code
+* Discussed class layout
+
+**What are you working on?**
+* Fleshing out class & component diagrams
+ 
+**What do you plan to do next?**
+* Structure code & agree on classes
+
+### Duration
+70 minutes
+
 # **9/30/20**
 ### Absent
 _None_
