@@ -1,3 +1,21 @@
+# **10/7/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Worked on class diagrams
+* Discussed design ideas and constraints
+
+**What are you working on?**
+* Align opposing views on UML structure
+ 
+**What do you plan to do next?**
+* Finalize UML
+* Begin coding
+
+### Duration
+40 minutes
+
 # **10/2/20**
 ### Absent
 _None_
