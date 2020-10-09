@@ -1,3 +1,20 @@
+# **10/9/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Worked on class/component diagram
+
+**What are you working on?**
+* Finish UML
+ 
+**What do you plan to do next?**
+* Begin coding
+
+### Duration
+40 minutes
+
+
 # **10/7/20**
 ### Absent
 _None_
