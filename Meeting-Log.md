@@ -1,3 +1,22 @@
+# **10/14/20**
+### Absent
+Plarent Cane
+### Meeting Summary
+**What have you done?**
+* Started coding
+* Basic class implementation
+**What are you working on?**
+* Implement movement method
+* Load linked list of rooms
+* Receiving player command
+**What do you plan to do next?**
+* Work on action functionality
+* Determining progress in game (history variable)
+* Flesh out story
+
+### Duration
+60 minutes
+
 # **10/9/20**
 ### Absent
 _None_
