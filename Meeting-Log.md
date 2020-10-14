@@ -5,10 +5,12 @@ Plarent Cane
 **What have you done?**
 * Started coding
 * Basic class implementation
+
 **What are you working on?**
 * Implement movement method
 * Load linked list of rooms
 * Receiving player command
+
 **What do you plan to do next?**
 * Work on action functionality
 * Determining progress in game (history variable)
