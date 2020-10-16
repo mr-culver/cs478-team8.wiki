@@ -1,3 +1,23 @@
+# **10/16/20**
+### Absent
+Plarent Cane, Dylan Watson (out of town)
+### Meeting Summary
+**What have you done?**
+* Brainstormed implementations
+
+**What are you working on?**
+* Implement movement method
+* Load linked list of rooms
+* Receiving player command
+
+**What do you plan to do next?**
+* Work on action functionality
+* Determining progress in game (history variable)
+* Flesh out story
+
+### Duration
+20 minutes
+
 # **10/14/20**
 ### Absent
 Plarent Cane
