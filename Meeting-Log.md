@@ -16,6 +16,9 @@ _?_
 * Determining progress in game -- add room names to history
 * Flesh out the story
 
+### Duration
+40 minutes
+
 # **10/16/20**
 ### Absent
 Plarent Cane, Dylan Watson (out of town)
