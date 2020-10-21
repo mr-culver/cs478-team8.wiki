@@ -1,3 +1,21 @@
+# **10/21/20**
+### Absent
+_?_
+### Meeting Summary
+**What have you done?**
+* Discussed what a text-based adventure game is with examples
+* Walked through basic code, discussed needed changes
+
+**What are you working on?**
+* Dividing sections of actionHandler()
+* Improving interpretation of user input
+* Formatting output text
+
+**What do you plan to do next?**
+* Work on basic action functionality -- take/examine
+* Determining progress in game -- add room names to history
+* Flesh out the story
+
 # **10/16/20**
 ### Absent
 Plarent Cane, Dylan Watson (out of town)
