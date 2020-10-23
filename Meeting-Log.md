@@ -1,3 +1,24 @@
+# **10/23/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Reviewed printing/reading methods
+* Utilized java.io.console
+
+**What are you working on?**
+* Handling formatting of output text
+* Displaying/recording history for user progress
+* Implementing basic action functionality (examine/take)
+
+**What do you plan to do next?**
+* Expand room descriptions (needed for action clarity)
+* Create test cases
+* Implement game end/restart
+
+### Duration
+40 minutes
+
 # **10/21/20**
 ### Absent
 _?_
