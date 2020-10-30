@@ -1,3 +1,21 @@
+# **10/30/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Discussed unit testing in VS Code
+* Set up project as a maven project
+
+**What are you working on?**
+* Presentation
+* Adding more actions & descriptions
+
+**What do you plan to do next?**
+* Implement game end/restart/save
+
+### Duration
+80 minutes
+
 # **10/28/20**
 ### Absent
 _None_
@@ -16,7 +34,7 @@ _None_
 * Add more actions (implement item class)
 
 ### Duration
-110 minutes
+70 minutes
 
 # **10/23/20**
 ### Absent
