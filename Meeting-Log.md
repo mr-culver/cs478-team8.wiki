@@ -1,3 +1,23 @@
+# **10/28/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Implemented print formatting
+* Basic history recording
+* Discussed unit testing in VS Code
+
+**What are you working on?**
+* Unit Testing
+
+**What do you plan to do next?**
+* Expand room descriptions
+* Implement game end/restart/save
+* Add more actions (implement item class)
+
+### Duration
+110 minutes
+
 # **10/23/20**
 ### Absent
 _None_
