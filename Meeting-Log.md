@@ -1,3 +1,37 @@
+# **11/6/20**
+### Absent
+Dylan Watson
+### Meeting Summary
+**What have you done?**
+* Reviewed p1 progress
+
+**What are you working on?**
+* Add actions and improve rooms
+
+**What do you plan to do next?**
+* P2 code plans
+* More unit tests
+
+### Duration
+30 minutes
+
+# **11/2/20**
+### Absent
+_None_
+### Meeting Summary
+**What have you done?**
+* Worked on presentation
+* Reviewed presentation
+
+**What are you working on?**
+* Finalizing presentation
+
+**What do you plan to do next?**
+* Implement game end/restart/save
+
+### Duration
+40 minutes
+
 # **10/30/20**
 ### Absent
 _None_
