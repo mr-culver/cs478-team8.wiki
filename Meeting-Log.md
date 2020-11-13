@@ -1,3 +1,42 @@
+# **11/13/20**
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* Divided/discussed work for p2 tasks
+
+**What are you working on?**
+* Actions for "winning" game
+* Menu function for restart/exit/save
+* Save functionality
+* Automated test for actions/completion
+
+**What do you plan to do next?**
+* Add input checking function for suggestions/more input
+* Flesh out more rooms and actions if we have time
+
+### Duration
+10 minutes
+
+# **11/6/20**
+### Absent
+Dylan Watson
+### Meeting Summary
+**What have you done?**
+* Reviewed p1 progress
+
+**What are you working on?**
+* Add actions and improve rooms
+
+**What do you plan to do next?**
+* P2 code plans
+* More unit tests
+
+### Duration
+30 minutes
+
+
 # **11/11/20**
 ### Absent
 _None_
