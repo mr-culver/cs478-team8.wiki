@@ -1,3 +1,24 @@
+# **11/11/20**
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* Reviewed user stories/needs for p2
+
+**What are you working on?**
+* Actions for "winning" game
+* Menu function for restart/exit/save
+* Save functionality
+* Automated test for actions/completion
+
+**What do you plan to do next?**
+* Add input checking function for suggestions/more input
+* Flesh out more rooms and actions if we have time
+
+### Duration
+30 minutes
+
 # **11/6/20**
 ### Absent
 Dylan Watson
