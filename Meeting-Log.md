@@ -19,24 +19,6 @@ _None_
 ### Duration
 10 minutes
 
-# **11/6/20**
-### Absent
-Dylan Watson
-### Meeting Summary
-**What have you done?**
-* Reviewed p1 progress
-
-**What are you working on?**
-* Add actions and improve rooms
-
-**What do you plan to do next?**
-* P2 code plans
-* More unit tests
-
-### Duration
-30 minutes
-
-
 # **11/11/20**
 ### Absent
 _None_
