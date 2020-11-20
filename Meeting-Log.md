@@ -1,3 +1,24 @@
+# **11/20/20**
+### Absent
+Mitch Culver
+
+### Meeting Summary
+**What have you done?**
+* Made progress with unit testing
+* Reviewed alternate print method
+
+**What are you working on?**
+* Actions for finishing the game
+* Unit testing for app.java
+* Save function
+
+**What do you plan to do next?**
+* Add input checking function for suggestions/more input
+* Flesh out more rooms and actions/better encounter functionality
+
+### Duration
+30 minutes
+
 # **11/13/20**
 ### Absent
 _None_
